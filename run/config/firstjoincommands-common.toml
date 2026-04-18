@@ -1,9 +1,0 @@
-
-[first_join]
-	#Whether first-join commands should run for new players.
-	enabled = true
-	#Commands to execute once for each player's first world login.
-	#Supports placeholders: <player>, <uuid>
-	#Leading slash is optional.
-	commands = ["starterkit give <player> default", "say Welcome <player> to the server!", "give <player> minecraft:stone 64"]
-
