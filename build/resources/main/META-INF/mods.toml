@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://github.com/0dividedby0"
+
+[[mods]]
+modId="firstjoincommands"
+version="1.0.0"
+displayName="First Join Commands"
+displayURL="https://github.com/0dividedby0"
+credits="Server-side first join automation utility for Forge 1.20.1."
+authors="0dividedby0"
+
+description='''Runs configurable server commands the first time each player joins a world.'''
+
+[[dependencies.firstjoincommands]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.firstjoincommands]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

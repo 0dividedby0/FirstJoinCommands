@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: firstjoincommands
+Specification-Vendor: 0dividedby0
+Specification-Version: 1
+Implementation-Title: first-join-commands
+Implementation-Version: 1.0.0
+Implementation-Vendor: 0dividedby0
+Implementation-Timestamp: 2026-04-18T12:55:14-0700
+
